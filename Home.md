@@ -1,1 +1,24 @@
-Welcome to the Whale-Simulator-2014 wiki!
+## Whale Simulator 2014!
+
+Welcome to the wiki for the world's premiere whale simulator!
+
+### TODO: 
+
+* Finish that derpy boat.
+
+* RPG system.
+
+* OPTIMIZE
+
+### Contact Info (In order of likeliness of me getting back to you): 
+
+* IRC: I very regularly hang out in irc.escapecraft.com:31337 #mine or really all the channels. X3
+
+* Escapecraft Forums: [DaemonLee](http://www.escapecraft.net/phpBB3/memberlist.php?mode=viewprofile&u=1618)
+
+* Youtube: [Daemon Schmidt](https://www.youtube.com/user/DaeliinBaek)
+
+* Email: spysoldier@gmail.com
+
+### Donating: 
+Hey, want to show how much you love Whale Simulator 2014? Well, I don't take donations directly but you can donate to help pay for server costs for Escapecraft. ;3 [Donate Here!](http://www.escapecraft.net/store.php)
