@@ -4,7 +4,7 @@ Welcome to the wiki for the world's premiere whale simulator!
 
 ### TODO: 
 
-* Finish that derpy boat.
+* Make damage system more advanced.
 
 * RPG system.
 
