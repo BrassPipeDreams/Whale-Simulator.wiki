@@ -16,6 +16,8 @@ Welcome to the wiki for the world's premiere whale simulator!
 
 * Escapecraft Forums: [DaemonLee](http://www.escapecraft.net/phpBB3/memberlist.php?mode=viewprofile&u=1618)
 
+* WordPress: [Brass Pipe Dreams](http://brasspipedreams.wordpress.com/)
+
 * Youtube: [Daemon Schmidt](https://www.youtube.com/user/DaeliinBaek)
 
 * Email: spysoldier@gmail.com
