@@ -1,0 +1,1 @@
+Welcome to the Whale-Simulator-2014 wiki!
