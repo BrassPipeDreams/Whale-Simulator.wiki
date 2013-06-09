@@ -4,14 +4,13 @@ Welcome to the wiki for the world's premiere whale simulator!
 
 ### Roadmap: 
 "APLHA":
-* Make the game over screen delete last gesture
+* achievements/whale facts
 * MrWhales' Sprites
 * Skunk's Music
 
 "BTEA":
 * RPG system
 * Moar boats
-* achievements/whale facts
 * Sound FX
 
 "RELEAES":
