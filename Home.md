@@ -2,17 +2,24 @@
 
 Welcome to the wiki for the world's premiere whale simulator!
 
-### TODO: 
+### Roadmap: 
+"APLHA":
+* Make the game over screen delete last gesture
+* MrWhales' Sprites
+* Skunk's Music
 
-* Make damage system more advanced.
+"BTEA":
+* RPG system
+* Moar boats
+* achievements/whale facts
+* Sound FX
 
-* RPG system.
-
-* OPTIMIZE
+"RELEAES":
+* OPTIMIZE (if possible)
 
 ### Contact Info (In order of likeliness of me getting back to you): 
 
-* IRC: I very regularly hang out in irc.escapecraft.com:31337 #mine or really all the channels. X3
+* IRC: I very regularly hang out in [irc.escapecraft.com:31337](http://www.escapecraft.net/chat.php) #mine or really all the channels. X3
 
 * Escapecraft Forums: [DaemonLee](http://www.escapecraft.net/phpBB3/memberlist.php?mode=viewprofile&u=1618)
 
