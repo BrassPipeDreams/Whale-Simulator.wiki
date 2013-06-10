@@ -3,8 +3,9 @@
 Welcome to the wiki for the world's premiere whale simulator!
 
 ### Roadmap: 
-"APLHA":
-* achievements/whale facts
+"APLHA": 
+* Write story
+* Finish achievements/whale facts
 * MrWhales' Sprites
 * Skunk's Music
 
