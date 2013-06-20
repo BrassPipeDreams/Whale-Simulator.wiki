@@ -13,6 +13,7 @@ Welcome to the wiki for the world's premiere whale simulator!
 * RPG system
 * Moar boats
 * Sound FX
+* Multi-thread
 
 "RELEAES":
 * OPTIMIZE (if possible)
