@@ -2,7 +2,7 @@
 
 Welcome to the wiki for the world's premiere whale simulator!
 
-####\#! (shabang) CHANGE OF PLANS KINDA!? >_< All development is on hold until I get a full time computer and LÖVE is updated to 0.9.0. 
+#### Development is on hold until I convert the whole project to C++ or not be lazy.
 
 ### Roadmap: 
 "APLHA": 
