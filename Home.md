@@ -5,19 +5,19 @@ Welcome to the wiki for the world's premiere whale simulator!
 #### Development is on hold for the most part until I convert the whole project to C++ or not be lazy.
 
 ### Roadmap: 
-"APLHA": 
+Alpha: 
 * Write story
 * Finish achievements/whale facts
 * MrWhales' Sprites
 * Skunk's Music
 
-"BTEA":
+Beta:
 * RPG system
 * Moar boats
 * Sound FX
 * Multi-thread
 
-"RELEAES":
+Release:
 * OPTIMIZE (if possible)
 
 ### Contact Info (In order of likeliness of me getting back to you): 
