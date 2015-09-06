@@ -27,10 +27,3 @@ Release:
 * IRC: I very regularly hang out in [irc.escapecraft.com:31337](http://www.escapecraft.net/chat.php) #mine or really all the channels. 
 
 * Escapecraft Forums: [DaemonLee](http://www.escapecraft.net/phpBB3/memberlist.php?mode=viewprofile&u=1618)
-
-* WordPress: [Brass Pipe Dreams](http://brasspipedreams.wordpress.com/)
-
-* Youtube: [Daemon Schmidt](https://www.youtube.com/user/DaeliinBaek)
-
-### Donating: 
-Hey, want to show how much you love Whale Simulator? Well, I don't take donations directly for this game but you can donate to help pay for server costs for Escapecraft. ;3 [Donate Here!](http://www.escapecraft.net/store.php)
